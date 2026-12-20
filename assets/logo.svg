@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#0B6B30" stroke-width="5"/>
+  <circle cx="60" cy="60" r="48" stroke="#12275A" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <!-- Homeopathic glass medicine bottle + medicinal leaf -->
+  <path d="M52 28 H68 V36 H52 Z" fill="#12275A"/>
+  <rect x="49" y="36" width="22" height="7" rx="2" fill="#0B6B30"/>
+  <rect x="44" y="45" width="32" height="42" rx="6" fill="#FAFDFB" stroke="#0B6B30" stroke-width="3.2"/>
+  <!-- Red medical cross & drops inside vial -->
+  <rect x="57" y="55" width="6" height="20" rx="1.5" fill="#C81E25"/>
+  <rect x="50" y="62" width="20" height="6" rx="1.5" fill="#C81E25"/>
+  <!-- Graceful green leaves embracing the vial -->
+  <path d="M36 84 C24 72, 24 52, 39 42 C41 58, 39 73, 36 84 Z" fill="#0B6B30"/>
+  <path d="M84 84 C96 72, 96 52, 81 42 C79 58, 81 73, 84 84 Z" fill="#0B6B30"/>
+  <!-- Bottom curved ribbon arc -->
+  <path d="M30 92 Q60 102 90 92" stroke="#C81E25" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
